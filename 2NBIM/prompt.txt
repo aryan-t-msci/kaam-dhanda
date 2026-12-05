@@ -1,0 +1,30 @@
+Sharing details/prompt of a task with you:
+
+"""
+Access the "C:\Users\tiwaary\OneDrive - MSCI Office 365\NBIM 2 Issuers Check case study\2_NBIM_issuers_eval_Desustche_Bank_CaseStudy.xlsx" file in this folder. For each asset/row, we need to check on the following things:
+
+Asset Issuer Relationship:
+1. Check if the URL is accessible or not 
+2. If URL is accessible, confirm if the URL belongs to the Issuer (or if it belongs to a subsidiary or some other company in the DMX) - attaching the updated DMX for reference
+3. Is the asset present on the URL? (facility name and address present on the URL)
+4. Does the asset actually belong to the issuer assigned?
+
+Asset Activity Relationship:
+1. Go through the relevant_url and satellite view and map tile of the co-ordinates, confirm from both to confirm what type of facility/asset is it - record activity type from both and then based on those observations infer the actual activity
+2. Sharing the Activity Hierarchy document for reference - based on that decide map the asset activity to the most suited activity for the hierarchy sheet. Preference is L2>L1>L0, if there are multiple activities, mention them as well
+3. Check and confirm if existing activity is exact match, a subset, a superset, or completely different from the mapped activity(ies) we got in step 2
+4. Based on activity type of the asset and GICS details of the company - is the activity (both existing and inferred) an anomaly? If so, can we confirm that the asset actually belongs to the issuer and that the activity type recorded is correct and it is a genuine case of an anomaly type asset being owned by the issuer, or if it is a case of inaccurate record needing corrections
+
+Asset Co-ordinate Relationship:
+1. Confirm if the address given for the facility is right or not
+2. Confirm if the existing co-ordinates are of the facility address (if confirmed to be right; of the actual asset address in case it varies from facility address)
+3. Confirm if in maps and satellite view, we can confirm that the co-ordinates are right on facility rooftop, backed by the Map POI (Baidu for China, Kakao for Korea, Google Maps for rest of the World)
+4. If 3 finds that the co-ordinate is not accurate, find the corrected co-ordinate for the facility
+
+At the end, based on all parameters for a relationship, we should have a one final column for each relationship (individual aspect columns for different aspect of each relationship can still be there, but these final columns become what are looked at to get top level view) covering whether that relationship is established (right) or not-established (wrong)
+Additionally, we need to add columns that help us identify if the row needs any corrections or not, if so, what all fields require correction (can be a list/json of col_name : corrected_value pairs)
+
+If required, make use of multiple sub agents running in parallel to ensure time optimization without compromising on quality, effort and confidence of work. Go through the file and task details in entirety and raise any questions, discrepancies and dependencies that need decisions or approvals from me in the start itself. Checkpoint your entire work across subagents and comprehensively at regular intervals, specially when approaching any usage limit, while sharing progress and findings on chat response as well
+"""
+
+Help me create a fool proof prompt/skill for this that will ensure that there is no shortcuts taken, all tasks are carried out with complete effort in the way they have been asked to, checkpointing and progress is done properly, post the initial decision/approval aspect ideally the skill should be able to proceed autonomously (unsupervised, user being away from screen) and outputs of all aspects and tasks are appended to a copy of the original sheet (original not tampered with) in such a way that there is clear understanding of what was done, what the result is, what needs to be done forward, while also allowing grouping or clustering as well. This skill/prompt should be model agnostic - meaning it should work on both Claude and ChatGPT/Codex as is. In case of skill, if you need to create separate skills for both (only if extremely necessary) - that too is fine. Ensure that the actual prompt/skill is precise, to the point while ensuring everything is fool-proof and properly addressed/taken care of. Enabling research mode for you to search on best practices for prompts/skills, so that they can help you on creating the same for this one
